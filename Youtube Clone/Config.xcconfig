@@ -1,0 +1,11 @@
+//
+//  Config.xcconfig
+//  Youtube Clone
+//
+//  Created by Rony Vincent on 16/10/25.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://developer.apple.com/documentation/xcode/adding-a-build-configuration-file-to-your-project
+
+API_KEY = AIzaSyDMGdOPVTPxLCaMkM_H6wQk9BVfr3gR02E
